@@ -47,5 +47,7 @@ join Store as s on o.StoreId = s.Id
 where o.Status = 3 and s.Name = N'Corner Grocery';
 
 # 11. Burger Spot changes its name. Which rows in the database must change?
-only the Store Table
+the Burger Spot row in the Store Table and Address table in the title column
+
 Update Store Set Name = N'New_Name' where Name = N'Burger Spot';
+Update Address Set Title = N'New_Name' where Title = N'Burger Spot';
