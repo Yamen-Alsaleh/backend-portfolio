@@ -8,3 +8,4 @@ Everything I build in the backend course lives here, from the first unit to the 
 - `basics/b02` — SQL tables, rows, and safe changes.
 - `basics/b03` — foreign keys, totals and joins.
 - `basics/b04` — a review of the practice database design.
+- `basics/b05` — my Mini-MyThings design: the drawing, four decisions, and the story played in SQL.
