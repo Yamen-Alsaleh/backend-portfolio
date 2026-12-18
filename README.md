@@ -10,3 +10,4 @@ Everything I build in the backend course lives here, from the first unit to the 
 - `basics/b04` — a review of the practice database design.
 - `basics/b05` — my Mini-MyThings design: the drawing, four decisions, and the story played in SQL.
 - `basics/b06` — C# classes, lists, enums and exceptions, in John's cart.
+- `basics/b07` — LINQ and async in John's cart, and a test with 100 requests.
