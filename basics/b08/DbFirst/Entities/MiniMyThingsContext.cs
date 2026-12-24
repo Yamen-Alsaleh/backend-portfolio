@@ -43,7 +43,7 @@ public partial class MiniMyThingsContext : DbContext
     {
         modelBuilder.Entity<Cart>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Cart__3214EC07B5AAEF2C");
+            entity.HasKey(e => e.Id).HasName("PK__Cart__3214EC07D0DAB4D4");
 
             entity.ToTable("Cart");
 
@@ -61,7 +61,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<CartLine>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__CartLine__3214EC07697FD298");
+            entity.HasKey(e => e.Id).HasName("PK__CartLine__3214EC070CBCE06E");
 
             entity.ToTable("CartLine");
 
@@ -80,7 +80,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<CartLineOption>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__CartLine__3214EC072F3DD949");
+            entity.HasKey(e => e.Id).HasName("PK__CartLine__3214EC07CC8EFD51");
 
             entity.ToTable("CartLineOption");
 
@@ -99,7 +99,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<Customer>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC074F04EFBE");
+            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC07A21725F8");
 
             entity.ToTable("Customer");
 
@@ -114,7 +114,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<CustomerAddress>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC073C9E177B");
+            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC077CF8FFA7");
 
             entity.ToTable("CustomerAddress");
 
@@ -136,7 +136,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<CustomerOrder>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC075B7141CD");
+            entity.HasKey(e => e.Id).HasName("PK__Customer__3214EC0722830C75");
 
             entity.ToTable("CustomerOrder");
 
@@ -171,7 +171,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<Driver>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Driver__3214EC07C1CFCE04");
+            entity.HasKey(e => e.Id).HasName("PK__Driver__3214EC0737A2B56C");
 
             entity.ToTable("Driver");
 
@@ -184,7 +184,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<OptionGroup>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__OptionGr__3214EC074D06403A");
+            entity.HasKey(e => e.Id).HasName("PK__OptionGr__3214EC0769C82326");
 
             entity.ToTable("OptionGroup");
 
@@ -198,7 +198,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<OptionItem>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__OptionIt__3214EC07BD94B154");
+            entity.HasKey(e => e.Id).HasName("PK__OptionIt__3214EC0767E93827");
 
             entity.ToTable("OptionItem");
 
@@ -213,7 +213,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<OrderLine>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__OrderLin__3214EC07FCEAB6C5");
+            entity.HasKey(e => e.Id).HasName("PK__OrderLin__3214EC073A329634");
 
             entity.ToTable("OrderLine");
 
@@ -229,7 +229,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<OrderLineOption>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__OrderLin__3214EC0719AED55E");
+            entity.HasKey(e => e.Id).HasName("PK__OrderLin__3214EC07256F335D");
 
             entity.ToTable("OrderLineOption");
 
@@ -244,7 +244,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<Product>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Product__3214EC07C8D8F01B");
+            entity.HasKey(e => e.Id).HasName("PK__Product__3214EC07B34A1ED0");
 
             entity.ToTable("Product");
 
@@ -260,7 +260,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<ProductOptionGroup>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__ProductO__3214EC07FDF5418D");
+            entity.HasKey(e => e.Id).HasName("PK__ProductO__3214EC07A8B7EB6C");
 
             entity.ToTable("ProductOptionGroup");
 
@@ -279,7 +279,7 @@ public partial class MiniMyThingsContext : DbContext
 
         modelBuilder.Entity<Store>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Store__3214EC07A915ABEB");
+            entity.HasKey(e => e.Id).HasName("PK__Store__3214EC07FD6729A5");
 
             entity.ToTable("Store");
 
