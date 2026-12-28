@@ -13,3 +13,4 @@ Everything I build in the backend course lives here, from the first unit to the 
 - `basics/b07` — LINQ and async in John's cart, and a test with 100 requests.
 - `basics/b08` — MiniMyThings as C# classes, with its settings kept out of git.
 - `basics/b09` — LINQ queries on MiniMyThings, read as SQL, and SQL injection stopped.
+- `basics/b10` — the model of MiniMyThings, built code first, in `YourApp.sln` at the root.
