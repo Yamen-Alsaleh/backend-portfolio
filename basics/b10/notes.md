@@ -131,7 +131,86 @@ Customer → CustomerOrder     Customer → Address → CustomerOrder.
 
 ## Part 5
 
+1- NULL	NULL	NULL	__EFMigrationsHistory	MigrationId	nvarchar 150    NO
+NULL	NULL	NULL	__EFMigrationsHistory	ProductVersion	nvarchar 32    NO
+
+2- for the differences I got these rows:
+NULL	NULL	NULL	__EFMigrationsHistory	MigrationId	nvarchar 150    NO
+NULL	NULL	NULL	__EFMigrationsHistory	ProductVersion	nvarchar 32    NO
+NULL	NULL	NULL	Address	Area	nvarchar 50    NO
+NULL	NULL	NULL	Address	BuildingNo	varchar 10    NO
+NULL	NULL	NULL	Address	City	nvarchar 50    NO
+NULL	NULL	NULL	Address	CustomerId	int  10 0  NO
+NULL	NULL	NULL	Address	DriverNote	nvarchar 200    YES
+NULL	NULL	NULL	Address	Floor	varchar 10    YES
+NULL	NULL	NULL	Address	Id	int  10 0  NO
+NULL	NULL	NULL	Address	Latitude	decimal  9 6  NO
+NULL	NULL	NULL	Address	Longitude	decimal  9 6  NO
+NULL	NULL	NULL	Address	Name	nvarchar 50    NO
+NULL	NULL	NULL	Address	Street	nvarchar 100    NO
+CustomerAddress	Area	nvarchar 50    NO	NULL	NULL	NULL
+CustomerAddress	BuildingNo	nvarchar 10    NO	NULL	NULL	NULL
+CustomerAddress	City	nvarchar 50    NO	NULL	NULL	NULL
+CustomerAddress	CustomerId	int  10 0  NO	NULL	NULL	NULL
+CustomerAddress	DriverNote	nvarchar 200    YES	NULL	NULL	NULL
+CustomerAddress	FloorNo	nvarchar 10    YES	NULL	NULL	NULL
+CustomerAddress	Id	int  10 0  NO	NULL	NULL	NULL
+CustomerAddress	Latitude	decimal  9 6  NO	NULL	NULL	NULL
+CustomerAddress	Longitude	decimal  9 6  NO	NULL	NULL	NULL
+CustomerAddress	Name	nvarchar 50    NO	NULL	NULL	NULL
+CustomerAddress	Street	nvarchar 100    NO	NULL	NULL	NULL
+NULL	NULL	NULL	CustomerOrder	AddressId	int  10 0  YES
+
+I had a few mistakes the first one is that the address Table had a different name than my table in MiniMyThings so I changed it in the configuration from builder.ToTable("Address"); to builder.ToTable("CustomerAddress");
+
+the second mistake was the type of BuildingNO and FloorNo in the database they were nvarchar so I removed IsUnicode from the configuration
+
+the third problem was a navigational problem between address and customerOrder I forgot the WithMany empty so I changed it into
+builder.HasOne(order => order.DeliveryAddress)
+    .WithMany(address => address.CustomerOrders)
+    .HasForeignKey(order => order.DeliveryAddressId)
+    .OnDelete(DeleteBehavior.Restrict);
+
+3- 
+
+Grill House
+
+11.500
+
+2.000
+
+0
+
+Classic Burger	1
+Classic Burger	1
+Fries	2
+
+1	11.500
+2	4.500
+
+1	2.000
+2	0.000
+
+1	1.000
+2	1.000
+
+1	6.500
+2	4.500
+
+Classic Burger	5.000
+Fries	1.250
+Cola	0.750
+
+Chicken Sandwich	3.750	1	Ketchup
+Cola	0.750	1	
+
 ## Part 6
+
+1- pull request number 1 https://github.com/Yamen-Alsaleh/backend-portfolio/pull/1
+
+2- 1 commit and 50 files changed
+
+4- cuz it was ignored by .gitignore
 
 ## migration
 dotnet ef migrations script --project Things.Data --startup-project Things.Api --output basics/b10/initial-create.sql
